@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Hotel zur Oper – Willkommen</title>
+  <style>
+    :root { --max: 1100px; }
+    body { margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; line-height:1.5; }
+    header { background:#0f172a; color:#fff; }
+    .wrap { max-width: var(--max); margin: 0 auto; padding: 20px; }
+    nav a { color:#fff; text-decoration:none; margin-right:14px; opacity:.9; }
+    nav a:hover { opacity:1; text-decoration:underline; }
+    .hero { padding: 48px 0; }
+    .hero h1 { margin: 0 0 10px; font-size: 40px; }
+    .hero p { margin: 0 0 18px; max-width: 70ch; opacity:.9; }
+    .btn { display:inline-block; background:#22c55e; color:#052e16; padding:10px 14px; border-radius:10px; font-weight:700; text-decoration:none; }
+    .btn.secondary { background:#e2e8f0; color:#0f172a; margin-left:10px; }
+    main { padding: 28px 0; }
+    .grid { display:grid; grid-template-columns: repeat(3, 1fr); gap:16px; }
+    .card { border:1px solid #e5e7eb; border-radius:16px; padding:16px; background:#fff; }
+    .card h3 { margin: 0 0 8px; }
+    .muted { color:#475569; }
+    .section { margin: 26px 0; }
+    .two { display:grid; grid-template-columns: 1.2fr .8fr; gap:16px; }
+    label { display:block; font-weight:600; margin:10px 0 6px; }
+    input, select, textarea { width:100%; padding:10px; border:1px solid #cbd5e1; border-radius:10px; font: inherit; }
+    textarea { min-height: 90px; resize: vertical; }
+    footer { background:#f1f5f9; margin-top: 30px; }
+    @media (max-width: 900px) { .grid { grid-template-columns: 1fr; } .two { grid-template-columns: 1fr; } }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="wrap">
+      <div style="display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap;">
+        <div style="font-weight:800; letter-spacing:.2px;">Hotel zur Oper</div>
+        <nav aria-label="Hauptnavigation">
+          <a href="#zimmer">Zimmer</a>
+          <a href="#services">Services</a>
+          <a href="#preise">Preise</a>
+          <a href="#kontakt">Kontakt</a>
+        </nav>
+      </div>
+
+      <section class="hero" aria-label="Startbereich">
+        <h1>Entspannen. Ankommen. Wohlfühlen.</h1>
+        <p>Willkommen im Hotel zur Oper – zentral gelegen, modern ausgestattet und mit Frühstück, Spa und kostenfreiem WLAN. Perfekt für City-Trip oder Business.</p>
+        <a class="btn" href="#buchung">Jetzt buchen</a>
+        <a class="btn secondary" href="#zimmer">Zimmer ansehen</a>
+      </section>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="zimmer" class="section">
+      <h2>Zimmer & Suiten</h2>
+      <p class="muted">Wähle das passende Zimmer – alle mit eigenem Bad, Schreibtisch, Smart-TV und Klimaanlage.</p>
+
+      <div class="grid" role="list">
+        <article class="card" role="listitem">
+          <h3>Standard</h3>
+          <p class="muted">Für 1–2 Personen · 18 m² · Stadtblick</p>
+          <ul>
+            <li>Queensize-Bett</li>
+            <li>Schreibtisch & WLAN</li>
+            <li>Regendusche</li>
+          </ul>
+        </article>
+
+        <article class="card" role="listitem">
+          <h3>Comfort</h3>
+          <p class="muted">Für 2 Personen · 24 m² · Ruhige Lage</p>
+          <ul>
+            <li>King-Size-Bett</li>
+            <li>Kaffeemaschine</li>
+            <li>Late Check-out (nach Verfügbarkeit)</li>
+          </ul>
+        </article>
+
+        <article class="card" role="listitem">
+          <h3>Suite</h3>
+          <p class="muted">Für 2–4 Personen · 40 m² · Balkon</p>
+          <ul>
+            <li>Getrennter Wohnbereich</li>
+            <li>Badewanne</li>
+            <li>Minibar</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <h2>Services</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Frühstück</h3>
+          <p class="muted">Buffet mit regionalen Produkten (06:30–10:30).</p>
+        </div>
+        <div class="card">
+          <h3>Spa & Fitness</h3>
+          <p class="muted">Sauna, Ruheraum und kleines Gym – täglich geöffnet.</p>
+        </div>
+        <div class="card">
+          <h3>Business</h3>
+          <p class="muted">Meetingraum, Drucker, schnelles WLAN, Early Check-in.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="preise" class="section">
+      <h2>Preise (Beispiel)</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Standard</h3>
+          <p><strong>ab 89 €</strong> / Nacht</p>
+          <p class="muted">Frühstück optional · Stornierung bis 24h</p>
+        </div>
+        <div class="card">
+          <h3>Comfort</h3>
+          <p><strong>ab 119 €</strong> / Nacht</p>
+          <p class="muted">Frühstück inklusive · Flexible Rate</p>
+        </div>
+        <div class="card">
+          <h3>Suite</h3>
+          <p><strong>ab 169 €</strong> / Nacht</p>
+          <p class="muted">Frühstück & Spa inklusive</p>
+        </div>
+      </div>
+      <p class="muted" style="margin-top:10px;">Hinweis: Preise sind Platzhalter und variieren je nach Saison.</p>
+    </section>
+
+    <section id="buchung" class="section">
+      <h2>Buchungsanfrage</h2>
+      <div class="two">
+        <form class="card" method="post" action="#" aria-label="Buchungsformular">
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px;">
+            <div>
+              <label for="anreise">Anreise</label>
+              <input id="anreise" name="anreise" type="date" required>
+            </div>
+            <div>
+              <label for="abreise">Abreise</label>
+              <input id="abreise" name="abreise" type="date" required>
+            </div>
+          </div>
+
+          <label for="zimmerart">Zimmerart</label>
+          <select id="zimmerart" name="zimmerart" required>
+            <option value="">Bitte wählen</option>
+            <option>Standard</option>
+            <option>Comfort</option>
+            <option>Suite</option>
+          </select>
+
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px;">
+            <div>
+              <label for="gaeste">Gäste</label>
+              <input id="gaeste" name="gaeste" type="number" min="1" max="6" value="2" required>
+            </div>
+            <div>
+              <label for="email">E-Mail</label>
+              <input id="email" name="email" type="email" placeholder="name@beispiel.de" required>
+            </div>
+          </div>
+
+          <label for="wunsch">Wünsche (optional)</label>
+          <textarea id="wunsch" name="wunsch" placeholder="z.B. Babybett, Allergien, spätere Anreise…"></textarea>
+
+          <button class="btn" type="submit" style="border:none; cursor:pointer; margin-top:12px;">
+            Anfrage senden
+          </button>
+        </form>
+
+        <aside class="card">
+          <h3>Warum Hotel zur Oper?</h3>
+          <ul>
+            <li>5 Min. zum Hauptbahnhof</li>
+            <li>Kostenfreies Highspeed-WLAN</li>
+            <li>24/7 Rezeption</li>
+            <li>Parkplätze nach Verfügbarkeit</li>
+          </ul>
+
+          <h3 style="margin-top:16px;">Check-in / Check-out</h3>
+          <p class="muted">Check-in ab 15:00 · Check-out bis 11:00</p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="kontakt" class="section">
+      <h2>Kontakt</h2>
+      <div class="card">
+        <p><strong>Hotel zur Oper</strong><br>
+          Musterstraße 12 · 10115 Berlin<br>
+          Tel.: +49 30 1234567 · E-Mail: info@hotel-zur-Oper.de
+        </p>
+            <!-- Google Maps Karte -->
+    <div style="margin-top:15px;">
+      <iframe
+        src="https://www.google.com/maps?q=Berlin&output=embed"
+        width="100%"
+        height="350"
+        style="border:0; border-radius:12px;"
+        allowfullscreen=""
+        loading="lazy">
+      </iframe>
+        <p class="muted">Tipp: Ersetze Adresse und Preise durch deine echten Daten. Optional kannst du hier eine Karte (Google Maps iframe) einbauen.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap" style="display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap;">
+      <small class="muted">© <span id="year"></span> Hotel zur Oper</small>
+      <small class="muted">Impressum · Datenschutz</small>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
